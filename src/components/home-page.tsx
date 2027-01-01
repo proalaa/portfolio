@@ -69,28 +69,33 @@ export function HomePage({ locale }: { locale: Locale }) {
                   <Stack>{dashboard.stack}</Stack>
                 </p>
               </div>
-              <dl
-                aria-label={dashboard.figuresLabel}
-                className="flex flex-col justify-center divide-y divide-line border-t border-line bg-surface-mid px-5 py-2 sm:px-8 lg:border-s lg:border-t-0"
-              >
-                {dashboard.figures.map((figure) => (
-                  <div
-                    key={figure.label}
-                    className="flex flex-row-reverse items-baseline justify-between gap-4 py-4"
-                  >
-                    <dt className="type-body text-end text-ink-muted">
-                      {figure.label}
-                    </dt>
-                    <dd
-                      lang="en"
-                      dir="ltr"
-                      className="type-display tabular-nums"
+              <div className="flex flex-col justify-center border-t border-line bg-surface-mid px-5 pt-5 pb-2 sm:px-8 sm:pt-8 lg:border-s lg:border-t-0">
+                <p id="figures-label" className="type-meta text-ink-muted">
+                  {dashboard.figuresLabel}
+                </p>
+                <dl
+                  aria-labelledby="figures-label"
+                  className="divide-y divide-line"
+                >
+                  {dashboard.figures.map((figure) => (
+                    <div
+                      key={figure.label}
+                      className="flex flex-row-reverse items-baseline justify-between gap-4 py-4"
                     >
-                      {figure.value}
-                    </dd>
-                  </div>
-                ))}
-              </dl>
+                      <dt className="type-body text-end text-ink-muted">
+                        {figure.label}
+                      </dt>
+                      <dd
+                        lang="en"
+                        dir="ltr"
+                        className="type-display tabular-nums"
+                      >
+                        {figure.value}
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
             </article>
 
             <article className={`${card} grid lg:grid-cols-2`}>
