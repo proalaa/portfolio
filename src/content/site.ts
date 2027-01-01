@@ -58,7 +58,6 @@ interface SiteContent {
     };
     more: {
       meta: string;
-      result?: string;
       title: string;
       body: string;
       stack: string;
@@ -69,14 +68,6 @@ interface SiteContent {
     eyebrow: string;
     title: string;
     roles: { period: string; place: string; title: string; body: string }[];
-  };
-  personal: {
-    eyebrow: string;
-    title: string;
-    name: string;
-    status: string;
-    body: string;
-    meta: string;
   };
   about: {
     eyebrow: string;
@@ -112,7 +103,7 @@ const en: SiteContent = {
   meta: {
     title: "Alaa Aldeen Al-Haddad — Software Engineer",
     description:
-      "Software engineer in Riyadh. Six years at Zid building and modernizing e-commerce software used by more than 12,000 merchants every day.",
+      "Software engineer in Riyadh. Six years at Zid building and modernizing an e-commerce platform with more than 12,000 merchants.",
   },
   name: "Alaa Aldeen",
   fullName: "Alaa Aldeen Al-Haddad",
@@ -130,7 +121,7 @@ const en: SiteContent = {
     eyebrow: "Software Engineer · Front-End & Product Systems · Riyadh",
     title:
       "I'm Alaa, a software engineer who cares about how software works, how it feels, and the people who use it.",
-    lead: "For the past six years at Zid, I've built and modernized e-commerce software that more than 12,000 merchants use every day. I work across front-end architecture, product thinking, and interface craft, taking ideas from an open specification to dependable production code.",
+    lead: "For the past six years at Zid, I've built and modernized e-commerce software for a platform with more than 12,000 merchants. I work across front-end architecture, product thinking, and interface craft, taking ideas from an open specification to dependable production code.",
     primary: "Explore selected work",
     secondary: "Get in touch",
   },
@@ -146,7 +137,7 @@ const en: SiteContent = {
       stack: "React · Vue · TypeScript · Django · PHP",
       figuresLabel: "ACROSS MY WORK AT ZID",
       figures: [
-        { value: "12,000+", label: "merchants on the dashboard daily" },
+        { value: "12,000+", label: "merchants on the platform" },
         { value: "587", label: "merged pull requests" },
         { value: "321", label: "code reviews" },
         { value: "5", label: "repositories in a single feature" },
@@ -171,9 +162,8 @@ const en: SiteContent = {
       },
       {
         meta: "GROWTH & UX",
-        result: "+18% conversion",
         title: "Product-led growth at Zid",
-        body: "Built guided onboarding, purchasable themes, and upgrade flows that contributed to an 18% lift in store conversion.",
+        body: "Built guided onboarding for new merchants, purchasable themes, and the upgrade and subscription checkout flows that take a store from sign-up to a paid plan.",
         stack: "Onboarding · Checkout · PostHog",
       },
       {
@@ -215,16 +205,8 @@ const en: SiteContent = {
       },
     ],
   },
-  personal: {
-    eyebrow: "03 — PERSONAL PROJECT",
-    title: "Curiosity outside work",
-    name: "Sakina",
-    status: "In progress",
-    body: "A mobile app exploring calm, thoughtful technology for everyday life. It is designed around quiet moments, few notifications, and gentle typography instead of attention-seeking feeds.",
-    meta: "Mobile product · Interaction design",
-  },
   about: {
-    eyebrow: "04 — ABOUT & CONTACT",
+    eyebrow: "03 — ABOUT & CONTACT",
     title: "Clarity before code",
     paragraphs: [
       "I believe great software comes from caring about the details people only notice when they're missing: predictable keyboard and RTL behavior, honest loading states, clean API contracts, and interfaces that respect people's time.",
@@ -301,7 +283,7 @@ const ar: SiteContent = {
   meta: {
     title: "علاء الدين الحداد — مهندس برمجيات",
     description:
-      "مهندس برمجيات في الرياض. ست سنوات في زد أبني وأطوّر برمجيات تجارة إلكترونية يستخدمها أكثر من 12,000 تاجر يوميًا.",
+      "مهندس برمجيات في الرياض. ست سنوات في زد أبني وأطوّر منصة تجارة إلكترونية تضم أكثر من 12,000 تاجر.",
   },
   name: "علاء الدين الحداد",
   fullName: "علاء الدين الحداد",
@@ -319,7 +301,7 @@ const ar: SiteContent = {
     eyebrow: "مهندس برمجيات · هندسة الواجهات والمنتجات الرقمية · الرياض",
     title:
       "أنا علاء، مهندس برمجيات أهتم بكيفية عمل البرمجيات، وبتجربة استخدامها، وبالناس الذين تُبنى لأجلهم.",
-    lead: "على مدى ست سنوات في زد، بنيت وطوّرت برمجيات تجارة إلكترونية يعتمد عليها أكثر من 12,000 تاجر يوميًا. أجمع بين هندسة الواجهات وفهم المنتج والعناية بتفاصيل التصميم، لأحوّل المتطلبات المعقدة إلى برمجيات متماسكة وموثوقة.",
+    lead: "على مدى ست سنوات في زد، بنيت وطوّرت برمجيات تجارة إلكترونية لمنصة تضم أكثر من 12,000 تاجر. أجمع بين هندسة الواجهات وفهم المنتج والعناية بتفاصيل التصميم، لأحوّل المتطلبات المعقدة إلى برمجيات متماسكة وموثوقة.",
     primary: "استكشف أبرز الأعمال",
     secondary: "تواصل معي",
   },
@@ -335,7 +317,7 @@ const ar: SiteContent = {
       stack: "React · Vue · TypeScript · Django · PHP",
       figuresLabel: "من مجمل عملي في زد",
       figures: [
-        { value: "12,000+", label: "تاجر على اللوحة يوميًا" },
+        { value: "12,000+", label: "تاجر على المنصة" },
         { value: "587", label: "طلب دمج مكتمل" },
         { value: "321", label: "مراجعة كود" },
         { value: "5", label: "مستودعات في ميزة واحدة" },
@@ -360,9 +342,8 @@ const ar: SiteContent = {
       },
       {
         meta: "النمو وتجربة المستخدم",
-        result: "\u2066+18%\u2069 تحوّل",
         title: "النمو المدفوع بالمنتج في زد",
-        body: "بنيت تجربة التهيئة الإرشادية، ومتجر الثيمات، ومسارات الترقية، وساهمت في رفع نسبة تحوّل المتاجر بمقدار 18%.",
+        body: "بنيت تجربة التهيئة الإرشادية للتجار الجدد، ومتجر الثيمات، ومسارات الترقية والدفع للاشتراكات التي تنقل المتجر من التسجيل إلى باقة مدفوعة.",
         stack: "Onboarding · Checkout · PostHog",
       },
       {
@@ -404,16 +385,8 @@ const ar: SiteContent = {
       },
     ],
   },
-  personal: {
-    eyebrow: "03 — مشروع شخصي",
-    title: "فضول خارج العمل",
-    name: "سكينة",
-    status: "قيد التطوير",
-    body: "تطبيق جوال يستكشف تقنية هادئة ومتأنية للحياة اليومية، مصمم حول لحظات السكون وقلة الإشعارات وتجربة قراءة مريحة، لا حول جذب الانتباه.",
-    meta: "تطبيق جوال · تصميم تفاعل",
-  },
   about: {
-    eyebrow: "04 — عنّي والتواصل",
+    eyebrow: "03 — عنّي والتواصل",
     title: "الوضوح قبل كتابة الكود",
     paragraphs: [
       "أؤمن أن البرمجيات المتقنة تبدأ بالاهتمام بتفاصيل لا يلاحظها المستخدم إلا عند غيابها: سلاسة التنقل بلوحة المفاتيح، ودعم حقيقي للعربية، ووضوح حالات التحميل، ودقة عقود البيانات، وواجهات تحترم وقت الإنسان.",

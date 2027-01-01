@@ -139,11 +139,8 @@ export function HomePage({ locale }: { locale: Locale }) {
                   className={`${card} flex flex-col justify-between gap-4 p-5 sm:p-6`}
                 >
                   <div>
-                    <p className="type-meta mb-2 flex justify-between gap-2 text-ink-muted">
-                      <span>{project.meta}</span>
-                      {project.result && (
-                        <span className="text-positive">{project.result}</span>
-                      )}
+                    <p className="type-meta mb-2 text-ink-muted">
+                      {project.meta}
                     </p>
                     <h3 className="type-title mb-2">{project.title}</h3>
                     <p className="type-body text-pretty text-ink-muted">
@@ -196,25 +193,6 @@ export function HomePage({ locale }: { locale: Locale }) {
               </li>
             ))}
           </ol>
-        </div>
-      </section>
-
-      <section className={column}>
-        <div className="border-t border-line py-12">
-          <Eyebrow>{t.personal.eyebrow}</Eyebrow>
-          <h2 className="type-headline mb-6">{t.personal.title}</h2>
-          <article className={`${card} p-5 sm:p-8`}>
-            <div className="mb-4 flex items-center gap-3">
-              <h3 className="type-subhead">{t.personal.name}</h3>
-              <span className="type-meta rounded-full border border-line bg-surface-mid px-2.5 py-0.5 text-ink-muted">
-                {t.personal.status}
-              </span>
-            </div>
-            <p className="type-body mb-4 max-w-prose text-pretty text-ink-muted">
-              {t.personal.body}
-            </p>
-            <p className="type-meta text-ink-muted">{t.personal.meta}</p>
-          </article>
         </div>
       </section>
 
